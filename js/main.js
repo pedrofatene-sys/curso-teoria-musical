@@ -47,8 +47,6 @@ const channels = [
     { id: '8WkYwdeif3o', name: 'Rearmonização Funcional (Mudando Acordes da Música)' }
 ];
 
-];
-
 // Estado atual
 let currentChannel = 0;
 let currentVolume = 100;
